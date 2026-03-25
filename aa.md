@@ -1,3 +1,6 @@
+
+| Alpha | Estado actual | Justificación |
+| --- | --- | --- |
 | Opportunity | `Value Established` | La oportunidad está claramente definida: digitalizar solicitud, seguimiento y pago de préstamos personales. Funcionalmente demostrada en ambiente local con 6 HUs implementadas (simulación, monitoreo, firma, autenticación, pago e historial). Sin embargo, no hay validación operativa con usuarios reales ni métricas de beneficio en producción. |
 | Stakeholders | `Involved` | Se identifican usuarios solicitantes, equipo de desarrollo (2025), tutor y equipo docente. Wiki documenta presentación del cliente. Sin embargo, falta registro de acuerdos formales, validación cerrada de requisitos con el cliente y evidencia de retroalimentación continua capturada en el repositorio (actas, comentarios en issues, etc.). |
 | Requirements | `Acceptable` | Las 6 HUs (`HU001-HU006`) están **completamente implementadas y funcionales** en el sistema. Existen criterios de aceptación descritos en la wiki. Sin embargo, para `Addressed` se requiere: (1) matriz de trazabilidad formal, (2) validación de aceptación documentada por stakeholder, (3) cierre explícito de cada requisito. La trazabilidad existe en código pero no en artefacto centralizado. |
